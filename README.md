@@ -1,4 +1,4 @@
-# FinTech-Dataset
+# FinTech Transaction Data Cleaning & Suspicious Record Flagging
 This project focuses on cleaning and transforming a complex fintech transaction dataset using SQL. 
 
 **Project Overview:**
